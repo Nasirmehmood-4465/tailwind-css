@@ -1,0 +1,31 @@
+
+*{margin: 0%;
+padding: 0%;
+
+}
+
+
+
+.nav-link{
+}
+
+form{
+width: 80%;
+}
+
+
+.pictures{
+   display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-top: 10px;
+    margin: 10px;
+    background-color: black;
+
+}
+.card{
+    margin-bottom: 8px;
+
+
+
+}
